@@ -76,6 +76,24 @@
         </li>
 
         <li>
+            <a href="asgn11/public/birds.php">
+            Assignment 11 - .env & login
+            </a>
+        </li>
+
+        <li>
+            <a href="asgn12/public/birds.php">
+            Assignment 12 - admin
+            </a>
+        </li>
+
+        <li>
+            <a href="asgn13/public/birds.php">
+            Assignment 13 - Using a Web API
+            </a>
+        </li>
+
+        <li>
             <a href="debugging_setup/index.php">
                 Debugging Setup
             </a>
